@@ -1,7 +1,7 @@
 {
     "id": "translate",
     "name": "Writing Translator",
-    "version": "1.4.11",
+    "version": "1.4.12",
     "minAppVersion": "1.0.0",
     "description": "Translate text and notes with Google Translate, DeepL, Azure, and more.",
     "author": "MCBT894",
